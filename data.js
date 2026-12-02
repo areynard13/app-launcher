@@ -21,5 +21,10 @@ const SITE = {
       url: "https://consistency.adrien-reynard.ch",
       iconURL: "https://consistency.adrien-reynard.ch/pwa-512.png",
     },
+    {
+      name: "Music Prettier",
+      url: "https://music-prettier.adrien-reynard.ch",
+      iconURL: "https://music-prettier.adrien-reynard.ch/favicon.ico"
+    }
   ],
 };
